@@ -1,6 +1,8 @@
 # Claude Web Export Viewer
 
 > 一個單檔 HTML 的 Claude.ai 資料匯出檢視器 —— 離線、隱私、開箱即用。
+>
+> **🌐 線上直接用:https://123hi123.github.io/joe-claude-web-export/**(資料同樣只在你的瀏覽器處理,不經任何伺服器)
 
 [English](#english) | [繁體中文](#繁體中文)
 

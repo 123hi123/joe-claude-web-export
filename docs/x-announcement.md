@@ -17,6 +17,7 @@
 📋 新版分卷匯出?一鍵打開全部下載連結
 🌙 深色模式 / 搜尋 / 收藏 / LaTeX
 
+線上直接用:https://123hi123.github.io/joe-claude-web-export/
 開源(GPL-3.0):https://github.com/123hi123/joe-claude-web-export
 
 ---
@@ -33,6 +34,7 @@ open in browser → drop files in → every conversation becomes a beautiful, se
 📋 one-click batch download for the new manifest exports
 🌙 dark mode, search, favorites, LaTeX
 
+Try it now: https://123hi123.github.io/joe-claude-web-export/
 Open source (GPL-3.0): https://github.com/123hi123/joe-claude-web-export
 
 ---

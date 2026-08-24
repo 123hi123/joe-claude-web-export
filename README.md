@@ -93,3 +93,15 @@ Data can optionally be cached locally in your browser (IndexedDB) so you don't h
 
 A derivative work of [crownleo/ClaudeViewer](https://github.com/crownleo/ClaudeViewer) (© crownleo, GPL-3.0), released under GPL-3.0.
 On top of the original: a fully redesigned interface, manifest guidance with one-click batch downloads, and split-archive filename support.
+
+---
+
+### 進階:打包「開檔即看」的個人封存檔
+
+把解壓後的各分卷放在同一資料夾,執行:
+
+```bash
+python3 tools/pack_archive.py <解壓資料夾> my-archive.html
+```
+
+會產出一個把**你的全部資料內嵌**的單一 HTML——打開即看,無需再匯入(含 design chats 與新版記憶檔轉換)。適合私人備份,請勿公開分享(內含你的對話內容)。

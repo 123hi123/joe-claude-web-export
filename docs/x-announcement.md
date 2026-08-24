@@ -1,7 +1,7 @@
 # X(Twitter)宣傳文案
 
 > 三個版本任選:中文單發 / 英文單發 / 英文 thread。
-> 發文前把 `https://github.com/123hi123/joe-claude-web-export` 換成實際連結,並附上 2–3 張截圖(建議:淺色列表、深色對話、manifest 引導視窗)。
+> 發文時建議附上 2–3 張截圖(推薦:淺色列表、深色對話、manifest 引導視窗,見 docs/screenshots/)。
 
 ---
 
